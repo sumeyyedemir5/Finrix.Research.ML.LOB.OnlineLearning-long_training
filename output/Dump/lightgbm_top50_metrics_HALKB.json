@@ -1,0 +1,1 @@
+{"train_auc": 0.6293986618706954, "val_auc": 0.548834876080216, "model_path": "output/logreg_top50_HALKB.pkl"}

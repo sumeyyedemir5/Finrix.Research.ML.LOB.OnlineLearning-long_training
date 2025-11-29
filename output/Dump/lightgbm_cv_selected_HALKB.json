@@ -1,0 +1,40 @@
+{
+  "company": "HALKB",
+  "n_splits": 5,
+  "folds": [
+    {
+      "fold": 1,
+      "val_auc": 0.6757648495395236,
+      "n_train": 27604,
+      "n_val": 6902
+    },
+    {
+      "fold": 2,
+      "val_auc": 0.6816134174528322,
+      "n_train": 27605,
+      "n_val": 6901
+    },
+    {
+      "fold": 3,
+      "val_auc": 0.670993416103778,
+      "n_train": 27605,
+      "n_val": 6901
+    },
+    {
+      "fold": 4,
+      "val_auc": 0.6701930342702429,
+      "n_train": 27605,
+      "n_val": 6901
+    },
+    {
+      "fold": 5,
+      "val_auc": 0.6800309684756798,
+      "n_train": 27605,
+      "n_val": 6901
+    }
+  ],
+  "mean_val_auc": 0.6757191371684114,
+  "std_val_auc": 0.004608834380543307,
+  "n_features": 35,
+  "feature_importances_csv": "output\\lightgbm_cv_feature_importances_HALKB.csv"
+}

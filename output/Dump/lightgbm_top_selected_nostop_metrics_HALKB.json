@@ -1,0 +1,1 @@
+{"train_auc": 0.8710742962110255, "val_auc": 0.5257577384295516, "model_path": "output/lightgbm_top_selected_nostop_HALKB.pkl", "n_features": 35}

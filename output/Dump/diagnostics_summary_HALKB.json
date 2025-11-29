@@ -1,0 +1,87 @@
+{
+  "company": "HALKB",
+  "datetime": "2025-10-21T12:38:23.685286",
+  "n_train_rows": 34526,
+  "n_val_rows": 7398,
+  "column_stats_csv": "output\\diagnostics_column_stats_HALKB.csv",
+  "sequence_train_summary": {
+    "n_sequences": 34506,
+    "time_steps": 20,
+    "n_features": 402,
+    "nan_in_sequences": 0,
+    "inf_in_sequences": 0,
+    "label_unique_vals": [
+      0.0,
+      1.0
+    ],
+    "label_counts": {
+      "0": 15051,
+      "1": 19455
+    }
+  },
+  "sequence_val_summary": {
+    "n_sequences": 7378,
+    "time_steps": 20,
+    "n_features": 402,
+    "nan_in_sequences": 0,
+    "inf_in_sequences": 0,
+    "label_unique_vals": [
+      0.0,
+      1.0
+    ],
+    "label_counts": {
+      "0": 2962,
+      "1": 4416
+    }
+  },
+  "alignment_samples": [
+    {
+      "index": 10,
+      "window_label": 1,
+      "raw_label": 1
+    },
+    {
+      "index": 100,
+      "window_label": 0,
+      "raw_label": 0
+    },
+    {
+      "index": 1000,
+      "window_label": 0,
+      "raw_label": 0
+    },
+    {
+      "index": 5000,
+      "window_label": 1,
+      "raw_label": 1
+    },
+    {
+      "index": 10000,
+      "window_label": 1,
+      "raw_label": 1
+    }
+  ],
+  "alignment_ok": true,
+  "latest_model_dir": "output\\model_20251021_142851",
+  "training_summary": {
+    "loss_start": 0.8257888555526733,
+    "loss_best": 0.6561498045921326,
+    "loss_end": 0.6572163701057434,
+    "val_loss_start": 0.6999071836471558,
+    "val_loss_best": 0.6992024183273315,
+    "val_loss_end": 0.7135918140411377,
+    "auc_start": 0.5217477679252625,
+    "auc_best": 0.6606479287147522,
+    "auc_end": 0.6574274301528931,
+    "val_auc_start": 0.5315192937850952,
+    "val_auc_best": 0.5484403371810913,
+    "val_auc_end": 0.5373913049697876,
+    "accuracy_start": 0.5148379802703857,
+    "accuracy_best": 0.6162696480751038,
+    "accuracy_end": 0.611487865447998,
+    "val_accuracy_start": 0.5367308259010315,
+    "val_accuracy_best": 0.5367308259010315,
+    "val_accuracy_end": 0.5227704048156738,
+    "n_epochs": 22
+  }
+}
